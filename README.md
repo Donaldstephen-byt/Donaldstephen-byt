@@ -9,7 +9,9 @@
 
 ## 🎨 About Me
 
-I’m passionate about React and frontend development. My focus is on writing scalable, maintainable code and building interfaces that are both beautiful and functional. I enjoy solving problems creatively and learning new ways to improve user experience.
+Great engineering begins with curiosity, and my inspiration comes from observing how people interact with the systems, spaces, and tools around them every day. I believe that every workflow, environment, and user habit holds the potential to spark smarter digital solutions. Rather than chasing fleeting design fads alone, I draw from architecture, motion, and industrial design to craft original interfaces that feel intuitive, enduring, and effortlessly responsive. Every product starts with a clear user journey, allowing each component to communicate purpose through its layout, micro-interactions, typography, and underlying logic.
+
+The physical world is one of my greatest sources of inspiration. Tactile materials, natural lighting, spatial depth, and fluid motion inspire balanced, cohesive interfaces that bring clarity and life to complex applications—turning heavy full-stack architecture into an experience that feels simple and natural to use.
 
 When I’m not coding, I’m exploring design concepts, reading about the latest frontend trends, or collaborating with fellow developers.  
 
