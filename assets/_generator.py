@@ -112,7 +112,7 @@ def wrap(w, h, inner, title):
 <rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="22" fill="none" stroke="#38bdf8" stroke-opacity=".18"/>
 </svg>'''
 
-# ---------------- BANNER -----------------
+# ---------------- BANNER ------------------
 def banner():
     lines = ["SOFTWARE ENGINEER", "UI/UX DESIGNER", "MOTION & INTERACTION DESIGNER", "3D VISUAL EXPLORER", "CYBERSECURITY & PENETRATION TESTING", "ENGINEERING THE DIGITAL EXPERIENCE"]
     n = len(lines); e = .025
