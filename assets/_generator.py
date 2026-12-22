@@ -138,7 +138,7 @@ def banner():
 '''
     return wrap(1200, 420, inner, "Donald Stephen - Digital Lab banner with swimming koi")
 
-# ---------------- HEADERS -----------------
+# ---------------- HEADERS ----------------
 def header(num, title, sub, k):
     kids = ["koiA", "koiB", "koiC", "koiD"]
     kid = kids[k % 4]
