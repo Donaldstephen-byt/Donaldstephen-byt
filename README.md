@@ -1,8 +1,6 @@
 <div align="center">
 
-<video src="./assets/animated_banner.mp4" poster="./assets/banner.svg" width="100%" autoplay loop muted playsinline aria-label="Donald Stephen - Digital Lab animated banner">
-  <img src="./assets/banner.svg" width="100%" alt="Donald Stephen - Digital Lab" />
-</video>
+<img src="./assets/animated_banner.gif" width="100%" alt="Donald Stephen - Digital Lab animated banner" />
 
 <br/>
 
